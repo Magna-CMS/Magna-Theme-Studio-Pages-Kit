@@ -1,0 +1,36 @@
+{
+    "name": "magna-cms/studio-pages-kit",
+    "description": "A theme addon for Studio: restyles the Magna Pages Loop block as a card grid with accent-coloured dates, so lists of pages look native to the theme. Needs Studio and Magna Pages.",
+    "type": "magna-theme-addon",
+    "keywords": [
+        "magna",
+        "magna-cms",
+        "magna-theme-addon",
+        "theme",
+        "magna-pages",
+        "addon",
+        "theme-addon",
+        "studio"
+    ],
+    "homepage": "https://github.com/Magna-CMS/Magna-Theme-Studio-Pages-Kit",
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "Magna Team",
+            "email": "jishnurajm@gmail.com",
+            "role": "Developer"
+        }
+    ],
+    "support": {
+        "issues": "https://github.com/Magna-CMS/Magna-Theme-Studio-Pages-Kit/issues",
+        "source": "https://github.com/Magna-CMS/Magna-Theme-Studio-Pages-Kit"
+    },
+    "require": {
+        "php": "^8.3"
+    },
+    "extra": {
+        "magna": {
+            "manifest": "theme.json"
+        }
+    }
+}
