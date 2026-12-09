@@ -11,13 +11,14 @@ A theme addon for [Studio](https://github.com/Magna-CMS/Magna-Theme-Studio). It 
 - It is also the reference example of a Magna theme addon: `"type": "magna-theme-addon"`, `extends` and `pairsWith` in `theme.json`.
 - Everything is escaped and links pass through Magna's URL sanitizer, the same contract as the Loop block's default view. An empty Loop renders nothing.
 
-## Install
+## How to install
 
-**From the marketplace:** in your Magna admin go to **Themes → Browse marketplace**, find **Studio Pages Kit** and choose **Get & install** (it is free; you need a connected Magna Account). It is added to your Magna Account and installed in one step.
+1. Install and activate the Studio theme first (System > Themes > Browse marketplace > Studio > **Get & install**, then **Activate** on the Installed tab). Magna Pages 0.9 or later must already be installed.
+2. Back on Browse marketplace, find Studio Pages Kit and choose **Get & install**. A connected Magna Account (**System > Magna Account**) is required.
+3. The kit appears under **Theme addons** on the Installed tab. There is nothing to activate: while Studio is active it shows as applied, and any Loop block on your pages renders as a card grid. With another theme active it shows "Waiting for magna-cms/theme-studio" and changes nothing.
+4. To see it, add a Loop block (source: Latest pages) to a page in Magna Pages, or import Studio's demo content, which already has one.
 
-**From a zip:** download the release zip from GitHub and upload it with **Themes → Upload theme**.
-
-There is nothing to activate: an installed addon applies whenever the theme it extends is active.
+Documentation: this README.
 
 ## Requirements
 
