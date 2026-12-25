@@ -1,5 +1,7 @@
 # Studio Pages Kit
 
+**[Website](https://magna.jrstudios.dev) · [Documentation](https://magna.jrstudios.dev/docs)**
+
 A theme addon for [Studio](https://github.com/Magna-CMS/Magna-Theme-Studio). It restyles the Magna Pages **Loop** block as a card grid with accent-coloured dates, so lists of pages look native to the theme.
 
 ![Loop block before and after the kit](art/01-before-after.png)
